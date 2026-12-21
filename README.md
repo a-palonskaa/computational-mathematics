@@ -18,24 +18,24 @@ This repository is dedicated to the homework for the Computational Mathematics M
 
 Решение системы \(\mathbf{F}(\mathbf{x})=\mathbf{0}\) сводится к
 минимизации функционала
-\[
+$
 \Phi(\mathbf{x}) = \tfrac12\|\mathbf{F}(\mathbf{x})\|^2
 = \tfrac12\,\mathbf{F}^T\mathbf{F},
 \qquad
 \nabla\Phi = J^T(\mathbf{x})\,\mathbf{F}(\mathbf{x}).
-\]
+$
 Решение системы — точка глобального минимума \(\Phi=0\).
 
 Градиентный спуск:
-\[
+$
 \mathbf{x}^{k+1} = \mathbf{x}^k - \alpha_k\,\mathbf{g}^k,
 \qquad
 \mathbf{g}^k = J^T(\mathbf{x}^k)\mathbf{F}(\mathbf{x}^k).
-\]
+$
 Шаг \(\alpha_k\) выбирается из минимизации линеаризованного
-функционала \(\tfrac12\|\mathbf{F}-\alpha J\mathbf{g}\|^2\) по
+функционала $\tfrac12\|\mathbf{F}-\alpha J\mathbf{g}\|^2$ по
 \(\alpha\):
-\[
+$
 \alpha_k = \frac{\mathbf{g}^T\mathbf{g}}{(J\mathbf{g})^T(J\mathbf{g})}
 = \frac{\|\mathbf{g}\|^2}{\|J\mathbf{g}\|^2}.
-\]
+$
